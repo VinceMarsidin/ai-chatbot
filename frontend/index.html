@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studentenportaal (prototype)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="melding-balk">Studentenprototype voor een schoolproject. Geen officiële website van AdeKUS.</div>
+  <header>
+    <strong>Studentenportaal</strong>
+    <nav><a href="#vakken">Keuzevakken</a><a href="#hulp">Hulp</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Welk keuzevak past bij jou?</h1>
+      <p>De keuzevak-assistent vergelijkt jouw cijfers en interesses met die van andere (gesimuleerde) studenten.</p>
+      <button id="open-hero">Start de chat</button>
+    </section>
+    <section class="kaarten" id="vakken">
+      <article><h2>Persoonlijk advies</h2><p>Maximaal drie keuzevakken, elk met een reden. Vanaf 3 behaalde vakken.</p></article>
+      <article><h2>Privacy</h2><p>Je geeft geen naam of studentnummer op.</p></article>
+      <article id="hulp"><h2>Jij beslist</h2><p>Het advies is een hulpmiddel. Twijfel je, ga dan naar een studieadviseur.</p></article>
+    </section>
+  </main>
+
+  <button id="chat-knop" aria-label="Chat openen">Chat</button>
+  <div id="chat" hidden>
+    <div class="chat-kop"><span>Keuzevak-assistent</span><button id="sluit" aria-label="Sluiten">×</button></div>
+    <div id="berichten" aria-live="polite"></div>
+    <div id="invoer"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
